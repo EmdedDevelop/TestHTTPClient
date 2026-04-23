@@ -1,0 +1,16 @@
+.vs/
+x64/
+TestClient/x64/
+
+*.ipch
+*.sdf
+*.ncb
+*.suo
+*.user
+*.userosscache
+
+
+*.exe
+*.ilk
+*.pdb
+*.obj
